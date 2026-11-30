@@ -36,3 +36,13 @@ main.py: Check CSV exists -> Create/open SQLite database -> Create users table
 ```
 
 I used [Datablist's 100 fake user records](https://github.com/datablist/sample-csv-files#people-csv-samples). Run the downloader before the importer. The user ID is the primary key, so running the import again updates existing users without adding duplicates.
+
+## 4. Send a link to the most complex Python code you have written
+
+[Agent-Hire code on GitHub](https://github.com/Qilun-ai/Agent-Hire/blob/4235d37431a4b8fbab3150e24d4e52272faae5ee/services/careers-scraper/src/career_scraper/discovery.py)
+
+## 5. Send a link to the most complex database code you have written
+
+GalaxyHire was a project I planned before Agent-Hire. I’ve since scrapped it.
+
+[GalaxyHire database code on GitHub](https://github.com/noobed-max/GalaxyHire/blob/7e186fa3725860a44febf8988bddb01e1b31d9c3/apps/api/data/graph/connection.py)
